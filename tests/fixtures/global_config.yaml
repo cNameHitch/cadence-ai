@@ -1,0 +1,12 @@
+# Test fixture: global Cadence config
+default_model: sonnet
+default_mode: headless
+terminal_app: Terminal
+claude_binary: null
+log_retention_days: 30
+max_concurrent_jobs: 3
+notification_method: native
+
+launchd:
+  plist_dir: ~/Library/LaunchAgents
+  label_prefix: com.cadence

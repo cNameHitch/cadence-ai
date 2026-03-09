@@ -1,0 +1,31 @@
+# Test fixture: multi-step pipeline
+id: morning-review
+name: Morning Review Pipeline
+description: Checks PRs, finds modified specs, summarizes findings
+
+steps:
+  - id: s1
+    name: Check Open PRs
+    type: skill
+    ref: code-review
+    model: sonnet
+    pass_output_to_next: true
+
+  - id: s2
+    name: Find Modified Specs
+    type: command
+    ref: "echo 'spec1.md\nspec2.md'"
+    pass_output_to_next: true
+
+  - id: s3
+    name: Summarize Findings
+    type: prompt
+    ref: "Summarize: {s1.output} and {s2.output}"
+    model: opus
+    pass_output_to_next: false
+
+on_failure: stop
+
+output:
+  save_result: true
+  result_format: markdown

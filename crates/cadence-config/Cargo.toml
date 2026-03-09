@@ -1,0 +1,19 @@
+[package]
+name = "cadence-config"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+cadence-models = { path = "../cadence-models" }
+serde = { workspace = true }
+serde_yaml = { workspace = true }
+thiserror = { workspace = true }
+dirs = { workspace = true }
+tracing = { workspace = true }
+which = { workspace = true }
+regex = { workspace = true }
+
+[dev-dependencies]
+tempfile = "3"

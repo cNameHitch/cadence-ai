@@ -1,0 +1,25 @@
+# Test fixture: skill-based job
+id: daily-spec-lint
+name: Daily Spec Lint
+description: Validate SDD specs for completeness
+enabled: true
+cron: "0 9 * * 1-5"
+model: sonnet
+mode: headless
+timeout_seconds: 120
+retry_count: 1
+retry_delay_seconds: 30
+
+task:
+  type: skill
+  ref: spec-lint
+  config:
+    spec_dir: ./specs
+    format: markdown
+
+notify_on:
+  - failure
+
+output:
+  save_result: true
+  result_format: markdown

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a1f"/>
+      <stop offset="100%" stop-color="#08080a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0b830"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect x="0" y="0" width="1024" height="1024" rx="220" ry="220" fill="url(#bg)"/>
+
+  <!-- Subtle border glow -->
+  <rect x="6" y="6" width="1012" height="1012" rx="217" ry="217" fill="none" stroke="#c9a22718" stroke-width="6"/>
+
+  <!-- Five cron fields: * | * | * | * | * -->
+  <!-- Rendered as a row of 5 asterisks with separators -->
+
+  <!-- Asterisk 1 (minute) -->
+  <text x="170" y="470" text-anchor="middle" dominant-baseline="central"
+        font-family="SF Mono, Menlo, Monaco, monospace" font-weight="700"
+        font-size="200" fill="url(#gold)" opacity="0.5">*</text>
+
+  <!-- Pipe 1 -->
+  <rect x="273" y="360" width="3" height="180" rx="1.5" fill="#c9a227" opacity="0.2"/>
+
+  <!-- Asterisk 2 (hour) -->
+  <text x="380" y="470" text-anchor="middle" dominant-baseline="central"
+        font-family="SF Mono, Menlo, Monaco, monospace" font-weight="700"
+        font-size="200" fill="url(#gold)" opacity="0.65">*</text>
+
+  <!-- Pipe 2 -->
+  <rect x="483" y="360" width="3" height="180" rx="1.5" fill="#c9a227" opacity="0.2"/>
+
+  <!-- Asterisk 3 (day) - center, largest -->
+  <text x="512" y="455" text-anchor="middle" dominant-baseline="central"
+        font-family="SF Mono, Menlo, Monaco, monospace" font-weight="800"
+        font-size="320" fill="url(#gold)">*</text>
+
+  <!-- Pipe 3 -->
+  <rect x="538" y="360" width="3" height="180" rx="1.5" fill="#c9a227" opacity="0.2"/>
+
+  <!-- Asterisk 4 (month) -->
+  <text x="644" y="470" text-anchor="middle" dominant-baseline="central"
+        font-family="SF Mono, Menlo, Monaco, monospace" font-weight="700"
+        font-size="200" fill="url(#gold)" opacity="0.65">*</text>
+
+  <!-- Pipe 4 -->
+  <rect x="748" y="360" width="3" height="180" rx="1.5" fill="#c9a227" opacity="0.2"/>
+
+  <!-- Asterisk 5 (dow) -->
+  <text x="854" y="470" text-anchor="middle" dominant-baseline="central"
+        font-family="SF Mono, Menlo, Monaco, monospace" font-weight="700"
+        font-size="200" fill="url(#gold)" opacity="0.5">*</text>
+
+  <!-- "cadence" text at bottom -->
+  <text x="512" y="780" text-anchor="middle" dominant-baseline="central"
+        font-family="SF Mono, Menlo, Monaco, monospace" font-weight="600"
+        font-size="100" fill="#c9a227" opacity="0.6"
+        letter-spacing="14">cadence</text>
+</svg>

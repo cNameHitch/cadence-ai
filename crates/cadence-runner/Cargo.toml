@@ -1,0 +1,35 @@
+[package]
+name = "cadence-runner"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+name = "cadence_runner"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cadence-runner"
+path = "src/main.rs"
+
+[dependencies]
+cadence-models = { path = "../cadence-models" }
+cadence-config = { path = "../cadence-config" }
+cadence-project = { path = "../cadence-project" }
+cadence-pipeline = { path = "../cadence-pipeline" }
+cadence-logger = { path = "../cadence-logger" }
+cadence-notify = { path = "../cadence-notify" }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+clap = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+serde_yaml = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+which = { workspace = true }
+
+[dev-dependencies]
+tempfile = "3"

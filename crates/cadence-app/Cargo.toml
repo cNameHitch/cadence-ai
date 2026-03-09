@@ -1,0 +1,36 @@
+[package]
+name = "cadence-app"
+version = "1.0.0"
+edition = "2021"
+authors = ["Jon Hitchcock"]
+license = "MIT"
+
+[lib]
+name = "cadence_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+tokio = { version = "1", features = ["full"] }
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+tracing = "0.1"
+which = "7"
+dirs = "5"
+
+cadence-models = { path = "../cadence-models" }
+cadence-config = { path = "../cadence-config" }
+cadence-project = { path = "../cadence-project" }
+cadence-launchd = { path = "../cadence-launchd" }
+cadence-cron = { path = "../cadence-cron" }
+cadence-runner = { path = "../cadence-runner" }
+cadence-logger = { path = "../cadence-logger" }
+cadence-notify = { path = "../cadence-notify" }

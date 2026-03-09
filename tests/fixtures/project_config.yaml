@@ -1,0 +1,10 @@
+# Test fixture: project config
+name: test-project
+path: /tmp/test-project
+description: A test project for integration tests
+default_model: sonnet
+default_mode: headless
+
+env:
+  RUST_LOG: info
+  PROJECT_ROOT: /tmp/test-project

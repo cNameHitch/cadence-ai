@@ -1,0 +1,43 @@
+[package]
+name = "cadence-integration-tests"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# This is a test-only crate — it only contains integration tests
+# and is not published or used as a dependency.
+
+[dependencies]
+cadence-models = { path = "../crates/cadence-models" }
+cadence-config = { path = "../crates/cadence-config" }
+cadence-cron = { path = "../crates/cadence-cron" }
+cadence-project = { path = "../crates/cadence-project" }
+cadence-launchd = { path = "../crates/cadence-launchd" }
+cadence-pipeline = { path = "../crates/cadence-pipeline" }
+cadence-logger = { path = "../crates/cadence-logger" }
+cadence-notify = { path = "../crates/cadence-notify" }
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1"
+tempfile = "3"
+
+[[test]]
+name = "job_lifecycle"
+path = "integration/job_lifecycle.rs"
+
+[[test]]
+name = "config_resolution"
+path = "integration/config_resolution.rs"
+
+[[test]]
+name = "pipeline_execution"
+path = "integration/pipeline_execution.rs"
+
+[[test]]
+name = "launchd_sync"
+path = "integration/launchd_sync.rs"
+
+[[test]]
+name = "project_management"
+path = "integration/project_management.rs"

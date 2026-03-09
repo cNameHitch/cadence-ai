@@ -1,0 +1,11 @@
+[package]
+name = "cadence-notify"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+cadence-models = { path = "../cadence-models" }
+thiserror = { workspace = true }
+tracing = { workspace = true }

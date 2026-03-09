@@ -1,0 +1,15 @@
+[package]
+name = "cadence-launchd"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+cadence-models = { path = "../cadence-models" }
+cadence-config = { path = "../cadence-config" }
+cadence-cron = { path = "../cadence-cron" }
+plist = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+dirs = { workspace = true }

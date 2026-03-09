@@ -1,0 +1,42 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/cadence-models",
+    "crates/cadence-config",
+    "crates/cadence-cron",
+    "crates/cadence-launchd",
+    "crates/cadence-runner",
+    "crates/cadence-pipeline",
+    "crates/cadence-project",
+    "crates/cadence-logger",
+    "crates/cadence-notify",
+    "crates/cadence-cli",
+    "tests",
+]
+exclude = [
+    "crates/cadence-app",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["Jon Hitchcock"]
+license = "MIT"
+repository = "https://github.com/cNameHitch/cadence"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "2"
+uuid = { version = "1", features = ["v4", "serde"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["json", "env-filter"] }
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+plist = "1"
+which = "7"
+dirs = "5"
+notify = "7"
+regex = "1"
